@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-plateau",
   "workflow": "Crawler",
-  "run_id": "46878994357",
+  "run_id": "47148796456",
   "run_attempt": "1",
-  "source_revision": "5f1f24704855ad2c7ba33e1de3488a19fcb57571",
+  "source_revision": "5821846cbae84b281f805833bcc1cdb3fae2e166",
   "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-12-02T12:14:37Z"
+  "crawled_at": "2026-12-03T16:19:01Z"
 }
