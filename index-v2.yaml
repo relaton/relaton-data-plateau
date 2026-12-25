@@ -2,9 +2,23 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 0
-    edition: '6.0'
-    volume: 本編＋付録
-  :file: data/plateau-handbook-00-60-with-appendix.yaml
+    edition: '1.0'
+  :file: data/plateau-handbook-00-10.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 0
+    edition: '2.0'
+  :file: data/plateau-handbook-00-20.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 0
+    edition: '3.0'
+  :file: data/plateau-handbook-00-30.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 0
+    edition: '4.0'
+  :file: data/plateau-handbook-00-40.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 0
@@ -20,23 +34,9 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 0
-    edition: '4.0'
-  :file: data/plateau-handbook-00-40.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 0
-    edition: '3.0'
-  :file: data/plateau-handbook-00-30.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 0
-    edition: '2.0'
-  :file: data/plateau-handbook-00-20.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 0
-    edition: '1.0'
-  :file: data/plateau-handbook-00-10.yaml
+    edition: '6.0'
+    volume: 本編＋付録
+  :file: data/plateau-handbook-00-60-with-appendix.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 0
@@ -44,23 +44,8 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 1
-    edition: '5.1'
-  :file: data/plateau-handbook-01-51.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 1
-    edition: '5.0'
-  :file: data/plateau-handbook-01-50.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 1
-    edition: '4.1'
-  :file: data/plateau-handbook-01-41.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 1
-    edition: '3.5'
-  :file: data/plateau-handbook-01-35.yaml
+    edition: '1.0'
+  :file: data/plateau-handbook-01-10.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 1
@@ -69,8 +54,23 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 1
-    edition: '1.0'
-  :file: data/plateau-handbook-01-10.yaml
+    edition: '3.5'
+  :file: data/plateau-handbook-01-35.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 1
+    edition: '4.1'
+  :file: data/plateau-handbook-01-41.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 1
+    edition: '5.0'
+  :file: data/plateau-handbook-01-50.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 1
+    edition: '5.1'
+  :file: data/plateau-handbook-01-51.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 1
@@ -78,23 +78,9 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 10
-    edition: '4.1'
-  :file: data/plateau-handbook-10-41.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 10
-    edition: '4.0'
-  :file: data/plateau-handbook-10-40.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 10
-    edition: '3.0'
-  :file: data/plateau-handbook-10-30.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 10
-    edition: '2.0'
-  :file: data/plateau-handbook-10-20.yaml
+    edition: '1.0'
+    annex: 1
+  :file: data/plateau-handbook-10-1-10.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 10
@@ -103,9 +89,23 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 10
-    edition: '1.0'
-    annex: 1
-  :file: data/plateau-handbook-10-1-10.yaml
+    edition: '2.0'
+  :file: data/plateau-handbook-10-20.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 10
+    edition: '3.0'
+  :file: data/plateau-handbook-10-30.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 10
+    edition: '4.0'
+  :file: data/plateau-handbook-10-40.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 10
+    edition: '4.1'
+  :file: data/plateau-handbook-10-41.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 100
@@ -149,8 +149,8 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 11
-    edition: '6.0'
-  :file: data/plateau-handbook-11-60.yaml
+    edition: '4.0'
+  :file: data/plateau-handbook-11-40.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 11
@@ -159,8 +159,8 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 11
-    edition: '4.0'
-  :file: data/plateau-handbook-11-40.yaml
+    edition: '6.0'
+  :file: data/plateau-handbook-11-60.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 11
@@ -208,8 +208,8 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 12
-    edition: '3.0'
-  :file: data/plateau-handbook-12-30.yaml
+    edition: '1.0'
+  :file: data/plateau-handbook-12-10.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 12
@@ -218,8 +218,8 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 12
-    edition: '1.0'
-  :file: data/plateau-handbook-12-10.yaml
+    edition: '3.0'
+  :file: data/plateau-handbook-12-30.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 125
@@ -321,23 +321,8 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 2
-    edition: '5.1'
-  :file: data/plateau-handbook-02-51.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 2
-    edition: '5.0'
-  :file: data/plateau-handbook-02-50.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 2
-    edition: '4.1'
-  :file: data/plateau-handbook-02-41.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 2
-    edition: '3.5'
-  :file: data/plateau-handbook-02-35.yaml
+    edition: '1.0'
+  :file: data/plateau-handbook-02-10.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 2
@@ -346,8 +331,23 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 2
-    edition: '1.0'
-  :file: data/plateau-handbook-02-10.yaml
+    edition: '3.5'
+  :file: data/plateau-handbook-02-35.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 2
+    edition: '4.1'
+  :file: data/plateau-handbook-02-41.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 2
+    edition: '5.0'
+  :file: data/plateau-handbook-02-50.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 2
+    edition: '5.1'
+  :file: data/plateau-handbook-02-51.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 2
@@ -395,29 +395,9 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 3
-    edition: '4.0'
-  :file: data/plateau-handbook-03-40.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 3
-    edition: '3.0'
-  :file: data/plateau-handbook-03-30.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 3
-    edition: '2.0'
-  :file: data/plateau-handbook-03-20.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 3
     edition: '1.0'
-  :file: data/plateau-handbook-03-10.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 3
-    edition: '3.0'
     annex: 1
-  :file: data/plateau-handbook-03-1-30.yaml
+  :file: data/plateau-handbook-03-1-10.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 3
@@ -427,9 +407,29 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 3
-    edition: '1.0'
+    edition: '3.0'
     annex: 1
-  :file: data/plateau-handbook-03-1-10.yaml
+  :file: data/plateau-handbook-03-1-30.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 3
+    edition: '1.0'
+  :file: data/plateau-handbook-03-10.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 3
+    edition: '2.0'
+  :file: data/plateau-handbook-03-20.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 3
+    edition: '3.0'
+  :file: data/plateau-handbook-03-30.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 3
+    edition: '4.0'
+  :file: data/plateau-handbook-03-40.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 3
@@ -477,8 +477,8 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 4
-    edition: '3.0'
-  :file: data/plateau-handbook-04-30.yaml
+    edition: '1.0'
+  :file: data/plateau-handbook-04-10.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 4
@@ -487,8 +487,8 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 4
-    edition: '1.0'
-  :file: data/plateau-handbook-04-10.yaml
+    edition: '3.0'
+  :file: data/plateau-handbook-04-30.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 40
@@ -538,13 +538,13 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 5
-    edition: '2.2'
-  :file: data/plateau-handbook-05-22.yaml
+    edition: '1.0'
+  :file: data/plateau-handbook-05-10.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 5
-    edition: '1.0'
-  :file: data/plateau-handbook-05-10.yaml
+    edition: '2.2'
+  :file: data/plateau-handbook-05-22.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 50
@@ -588,8 +588,8 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 6
-    edition: '3.0'
-  :file: data/plateau-handbook-06-30.yaml
+    edition: '1.0'
+  :file: data/plateau-handbook-06-10.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 6
@@ -598,8 +598,8 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 6
-    edition: '1.0'
-  :file: data/plateau-handbook-06-10.yaml
+    edition: '3.0'
+  :file: data/plateau-handbook-06-30.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 60
@@ -635,13 +635,8 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 7
-    edition: '4.0'
-  :file: data/plateau-handbook-07-40.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 7
-    edition: '3.0'
-  :file: data/plateau-handbook-07-30.yaml
+    edition: '1.0'
+  :file: data/plateau-handbook-07-10.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 7
@@ -650,8 +645,13 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 7
-    edition: '1.0'
-  :file: data/plateau-handbook-07-10.yaml
+    edition: '3.0'
+  :file: data/plateau-handbook-07-30.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 7
+    edition: '4.0'
+  :file: data/plateau-handbook-07-40.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 70
@@ -695,13 +695,13 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 8
-    edition: '2.0'
-  :file: data/plateau-handbook-08-20.yaml
+    edition: '1.0'
+  :file: data/plateau-handbook-08-10.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 8
-    edition: '1.0'
-  :file: data/plateau-handbook-08-10.yaml
+    edition: '2.0'
+  :file: data/plateau-handbook-08-20.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 80
@@ -741,23 +741,8 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 9
-    edition: '6.0'
-  :file: data/plateau-handbook-09-60.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 9
-    edition: '5.0'
-  :file: data/plateau-handbook-09-50.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 9
-    edition: '4.0'
-  :file: data/plateau-handbook-09-40.yaml
-- :id:
-    _type: pubid:plateau:handbook
-    number: 9
-    edition: '3.0'
-  :file: data/plateau-handbook-09-30.yaml
+    edition: '1.0'
+  :file: data/plateau-handbook-09-10.yaml
 - :id:
     _type: pubid:plateau:handbook
     number: 9
@@ -766,8 +751,23 @@
 - :id:
     _type: pubid:plateau:handbook
     number: 9
-    edition: '1.0'
-  :file: data/plateau-handbook-09-10.yaml
+    edition: '3.0'
+  :file: data/plateau-handbook-09-30.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 9
+    edition: '4.0'
+  :file: data/plateau-handbook-09-40.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 9
+    edition: '5.0'
+  :file: data/plateau-handbook-09-50.yaml
+- :id:
+    _type: pubid:plateau:handbook
+    number: 9
+    edition: '6.0'
+  :file: data/plateau-handbook-09-60.yaml
 - :id:
     _type: pubid:plateau:technical-report
     number: 90
