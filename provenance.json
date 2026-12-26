@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-plateau",
   "workflow": "Crawler",
-  "run_id": "51837050636",
+  "run_id": "51991019653",
   "run_attempt": "1",
-  "source_revision": "480802eaee5e53ca33cce9121ab51a3d225ff767",
+  "source_revision": "ac1b756fae68158efe699ba2e5c41c321e4ea1ac",
   "crawler": "bundle exec relaton-fetch plateau",
-  "crawled_at": "2026-12-25T19:33:54Z"
+  "crawled_at": "2026-12-26T18:38:52Z"
 }
